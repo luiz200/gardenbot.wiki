@@ -40,6 +40,7 @@ Para configurar sua máquina e executar o projeto, você deve seguir os passos a
 
 ### **8. Execute a aplicação:**
 
-> `flask run`
+> `flask run --host=0.0.0.0 --port=8080`
+Com esse comando, você conseguirá acessar a aplicação de qualquer computador.
 
 **Recomendo criar um arquivo .env para as variáveis de ambiente dentro da pasta .\plataforma-web**
