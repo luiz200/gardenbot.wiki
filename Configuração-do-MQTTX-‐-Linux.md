@@ -34,4 +34,4 @@ _- Instale o arquivo .deb usando o instalador dpkg:_
 ![Captura de tela 2024-02-06 204007](https://github.com/luiz200/gardenbot/assets/51883536/e9ac5033-d703-402b-977b-81cbe9e9bc51)
 
 
-
+**Agora a sua aplicação está pronta para uso.**
