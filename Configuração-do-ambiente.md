@@ -1,6 +1,4 @@
-## Configuração do ambiente
-
-Para configurar sua máquina e executar o projeto, você deve seguir os passos abaixo:
+**Para configurar sua máquina e executar o projeto, você deve seguir os passos abaixo:**
 
 ### **1. Crie uma pasta através do terminal/prompt:**
 
