@@ -1,5 +1,3 @@
-# Configuração
-
 ## 1. Fazer o download
 
 Acesse o link https://mqttx.app/downloads. Ele irá redirecioná-lo para a aba de download do MQTTX. Na mesma página, você poderá selecionar a versão do MQTTX compatível com o seu sistema operacional.
