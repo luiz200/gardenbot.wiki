@@ -15,4 +15,6 @@ Para criar uma nova conexão no MQTTX, será necessário abrir a aplicação.
     
     - Segundo, escolha o nome de usuário no campo "Username";
     
-    - Terceiro, crie uma senha de acesso no campo "Password".
+    - Terceiro, crie uma senha de acesso no campo "Password";
+    
+    - Quarto, clique em "Connect" para finalizar a criação da conexão.
