@@ -1,4 +1,4 @@
-Para criar uma nova conexão no MQTTX, será necessário abrir a aplicação.
+Para criar uma nova conexão no MQTTX, será necessário abrir a aplicação e seguir os passos abaixo.
 
 # Passos para criar uma conexão
 
