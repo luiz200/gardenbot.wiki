@@ -1,10 +1,10 @@
 Para configurar as variáveis de ambiente necessárias para o seu projeto, siga estas etapas:
 
-## 1. Navegue até a pasta `...\gardenbot\plataforma-web` no seu sistema de arquivos.
+1. Navegue até a pasta `...\gardenbot\plataforma-web` no seu sistema de arquivos.
 
-## 2. Crie um arquivo chamado `.env` nesta pasta.
+2. Crie um arquivo chamado `.env` nesta pasta.
 
-## 3. Abra o arquivo `.env` com um editor de texto e adicione as seguintes variáveis:
+3. Abra o arquivo `.env` com um editor de texto e adicione as seguintes variáveis:
 
    ```plaintext
    # Configuração do MQTT
