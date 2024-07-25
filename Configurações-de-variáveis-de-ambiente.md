@@ -19,3 +19,14 @@ Para configurar as variáveis de ambiente necessárias para o seu projeto, siga 
    # Configuração do Flask
 
    FLASK_APP=app.py
+
+1. Navegue até a pasta `...\gardenbot\bot-telegram` no seu sistema de arquivos.
+
+2. Crie um arquivo chamado `.env` nesta pasta.
+
+3. Abra o arquivo `.env` com um editor de texto e adicione as seguintes variáveis:
+
+   ```plaintext
+   # Configuração do Telegram
+
+   TELEGRAM_BOT_TOKEN='seu-bot-token'
